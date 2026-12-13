@@ -19,119 +19,158 @@
 \setlength{\parindent}{0pt}
 
 \newcommand{\cvsection}[1]{%
-	\vspace{2pt}\par
-	{\Large\bfseries\color{sectionblue}#1}\par
-	\vspace{2pt}\hrule\vspace{6pt}
+	\vspace{1pt}\par
+	{\large\bfseries\color{sectionblue}#1}\par
+	\vspace{1pt}\hrule\vspace{4pt}
 }
 
 \newcommand{\cvsubsection}[3]{%
-	\par {\large\bfseries #1} \hfill {\bfseries #2} \par {\textit{#3}} \vspace{4pt}
+	\par {\normalsize\bfseries #1} \hfill {\bfseries #2} \par {\textit{#3}} \vspace{3pt}
 }
 
 \newcommand{\jobsection}[3]{%
-	\par {\large #1} \hfill {\bfseries #2} \par {\textit{#3}} \vspace{4pt}
-}
-
-\newcommand{\cvproject}[1]{%
-	\par {{\bfseries{\textit{#1}}}} \par \vspace{4pt}
+	\par {\normalsize #1} \hfill {\bfseries #2} \par {\textit{#3}} \vspace{3pt}
 }
 
 \begin{document}
-	
+
 	%---------------- HEADER ----------------
 	\begin{center}
-		{\Huge\bfseries Bruno Guzzo}\par
-		\vspace{4pt}
-		{\Large \textbf{System Engineer} | AI \& ML Specialist}
+		{\LARGE\bfseries Bruno Guzzo}\par
+		\vspace{2pt}
+		{\large \textbf{System Engineer} | AI \& ML Specialist}
 	\end{center}
 %	\vspace{5pt}
-	
+
 	%---------------- TWO-COLUMN LAYOUT USING MINIPAGE (70-30) ----------------
 	\begin{minipage}[t]{0.65\linewidth}
 		\vspace{0pt} % Top-align
-		
+
 		%---------------- LEFT COLUMN ----------------
 		\cvsection{Work Experience}
-		
-		\jobsection{\textbf{System Engineer}}{April 2026 -- Present}{\href{https://aws.amazon.com/}{AWS (EUSC, Managed Operations), Dublin}}
+
+		\jobsection{\textbf{System Engineer}}{April 2026 -- Present}%
+		{\href{https://aws.amazon.com/}{AWS (EUSC, Managed Operations), Dublin}}
 		\begin{itemize}[leftmargin=*, nosep]
-			\item \footnotesize Providing system engineering and operational support within the \textbf{European Union Sovereignty Cloud (EUSC)} Managed Operations, ensuring high availability and compliance for critical infrastructure. Responsible for managing and scaling \textbf{Amazon DynamoDB} and \textbf{Amazon Redshift} clusters.
+			\item \footnotesize Providing system engineering and operational support within the \textbf{European Union
+			Sovereignty Cloud (EUSC)} Managed Operations, ensuring high availability and compliance for critical
+			infrastructure. Responsible for managing and scaling \textbf{Amazon DynamoDB} and \textbf{Amazon Redshift}
+			clusters.
 		\end{itemize}
-		
+
 		\vspace{7pt}
-		\jobsection{\textbf{AI Specialist} (Mid-Senior Consultant)}{January 2025 -- April 2026}{\href{https://www.reply.com/go-reply/en}{Go Reply, Turin}}
-		
+		\jobsection{\textbf{AI Specialist} (Mid-Senior Consultant)}{January 2025 -- April 2026}%
+		{\href{https://www.reply.com/go-reply/en}{Go Reply, Turin}}
+
 		\begin{itemize}[leftmargin=*, nosep]
 			% MISE - BIANCA
-			\item \footnotesize Coordinated a multi-company effort to gather customer requirements for a \textbf{research-oriented healthcare platform}, enabling centralized and rapid clinical or genomic \textbf{data retrieval}. Lead project key phases form defining a complete \textbf{functional analysis} document, design a \textbf{cloud-native architecture} and implementation throught sprint planning.      
-			
+			\item \footnotesize Coordinated a multi-company effort to gather customer requirements for a
+			\textbf{research-oriented healthcare platform}, enabling centralized and rapid clinical or genomic
+			\textbf{data retrieval}. Lead project key phases form defining a complete \textbf{functional analysis}
+			document, design a \textbf{cloud-native architecture} and implementation throught sprint planning.
+
 			% Azimut
 			\vspace{5pt}
-			\item \footnotesize Directed a cross-functional team of developers in delivering a \textbf{B2C cloud-native mobile application} enabling after-sales support, digital documentation access via \textbf{Gen-AI RAG chat-bot} and seamless multi-cloud \textbf{CRM integration}. Guided the adoption of a distributed serverless \textbf{micro-services} architecture coordinated using \textbf{Google Pub/Sub} to enforce \textbf{fault isolation} and scalability. 
-			
-			% FAO 
+			\item \footnotesize Directed a cross-functional team of developers in delivering a \textbf{B2C cloud-native
+			mobile application} enabling after-sales support, digital documentation access via \textbf{Gen-AI RAG
+			chat-bot} and seamless multi-cloud \textbf{CRM integration}. Guided the adoption of a distributed
+			serverless \textbf{micro-services} architecture coordinated using \textbf{Google Pub/Sub} to enforce
+			\textbf{fault isolation} and scalability.
+
+			% FAO
 			\vspace{5pt}
-			\item \footnotesize Designed and implemented a scalable \textbf{legal treaties search engine} and \textbf{RAG solution} using \textbf{Vertex AI} and \textbf{BigQuery} with a highly efficient and concurrent data ingestion pipeline, enabling insight generation and optimization of customer workflow. 
-			Successfully improved data processing speed by \textbf{94\%} after adopting a serverless cloud-native master/worker architecture relying on \textbf{Cloud Task} and \textbf{Cloud Run} for concurrent workloads distribution.      
-			
-			% Advisory & business development	
-			\vspace{5pt}		
-			\item \footnotesize Advised clients on \textbf{AI and agent-based system} integration, facilitating the adoption of Google Cloud enterprise ecosystem via \textbf{custom-tailored RFP solutions} to improve critical business processes.
-			Increased client adoption rate of Vertex AI by \textbf{30\%}.  
-			
+			\item \footnotesize Designed and implemented a scalable \textbf{legal treaties search engine} and
+			\textbf{RAG solution} using \textbf{Vertex AI} and \textbf{BigQuery} with a highly efficient and concurrent
+			data ingestion pipeline, enabling insight generation and optimization of customer workflow.
+			Successfully improved data processing speed by \textbf{94\%} after adopting a serverless cloud-native
+			master/worker architecture relying on \textbf{Cloud Task} and \textbf{Cloud Run} for concurrent workloads
+			distribution.
+
+			% Advisory & business development
+			\vspace{5pt}
+			\item \footnotesize Advised clients on \textbf{AI and agent-based system} integration, facilitating the
+			adoption of Google Cloud enterprise ecosystem via \textbf{custom-tailored RFP solutions} to improve
+			critical business processes.
+			Increased client adoption rate of Vertex AI by \textbf{30\%}.
+
 			% FAO Mgmt
 			\vspace{5pt}
-			\item \footnotesize Managed \textbf{strategic client engagement} within the global development industry, coordinating \textbf{multi-project cloud advisory} and \textbf{resource allocation} that mobilized \textbf{20\%} of the BU workforce and drove \textbf{30\%} of unit profitability.
-			
+			\item \footnotesize Managed \textbf{strategic client engagement} within the global development industry,
+			coordinating \textbf{multi-project cloud advisory} and \textbf{resource allocation} that mobilized
+			\textbf{20\%} of the BU workforce and drove \textbf{30\%} of unit profitability.
+
 			% Development
 			\vspace{5pt}
-			\item \footnotesize Mentored junior engineers, \textbf{promoted agile best practices} through knowledge-sharing events, and \textbf{coordinated sprint reviews} and retrospectives to accelerate team performance and continuous improvement. 
-			Successfully decreased code-review time by \textbf{60\%}.  
+			\item \footnotesize Mentored junior engineers, \textbf{promoted agile best practices} through
+			knowledge-sharing events, and \textbf{coordinated sprint reviews} and retrospectives to accelerate team
+			performance and continuous improvement.
+			Successfully decreased code-review time by \textbf{60\%}.
 		\end{itemize}
-		
+
 		\vspace{6pt}
-		\jobsection{\textbf{Cloud Engineer} (Consultant)}{June 2022 -- December 2024}{\href{https://www.reply.com/go-reply/en}{Go Reply, Turin}}
+		\jobsection{\textbf{Cloud Engineer} (Consultant)}{June 2022 -- December 2024}%
+		{\href{https://www.reply.com/go-reply/en}{Go Reply, Turin}}
 		\begin{itemize}[leftmargin=*, nosep]
-			
+
 			% Infarm
-			\item \footnotesize Contributed to the development of a digital platform for the \textbf{agriculture and food sector}, enhancing \textbf{data collection and analytics} capabilities to support evidence-based decision-making on sustainable farming and antimicrobial resistance. 
-			Lead the platform \textbf{migration to Google Cloud} relying on IAC best-practices as full \textbf{Terraform foundation} and \textbf{GCP Fabric} modules to ensure custom service configuration and resources tracking.
+			\item \footnotesize Contributed to the development of a digital platform for the \textbf{agriculture and
+			food sector}, enhancing \textbf{data collection and analytics} capabilities to support evidence-based
+			decision-making on sustainable farming and antimicrobial resistance.
+			Lead the platform \textbf{migration to Google Cloud} relying on IAC best-practices as full
+			\textbf{Terraform foundation} and \textbf{GCP Fabric} modules to ensure custom service configuration and
+			resources tracking.
 			Successfully reduced infrastructural fixed-costs by \textbf{30\%}.
-			
+
 			% Dev/Ops
 			\vspace{5pt}
-			\item \footnotesize Designed efficient multi-stage \textbf{Git-Hub} and \textbf{Git-Lab CI/CD pipeline} for quickest application deployment to production using \textbf{Cloud Build} for \textbf{Docker} image building and a fine-grained configured \textbf{Cloud Run} instance (or Firebase hosting) for computing. Bug-free releases are accomplished leveraging a comprehensive test-cases suite targeting both back-end, using \textbf{Junit} or \textbf{PyTest}, and front-end, using \textbf{Selenium} to mimic end-user actions.       
-			
+			\item \footnotesize Designed efficient multi-stage \textbf{Git-Hub} and \textbf{Git-Lab CI/CD pipeline} for
+			quickest application deployment to production using \textbf{Cloud Build} for \textbf{Docker} image building
+			and a fine-grained configured \textbf{Cloud Run} instance (or Firebase hosting) for computing. Bug-free
+			releases are accomplished leveraging a comprehensive test-cases suite targeting both back-end, using
+			\textbf{Junit} or \textbf{PyTest}, and front-end, using \textbf{Selenium} to mimic end-user actions.
+
 			% Vodafone
 			\vspace{5pt}
-			\item \footnotesize Modernized a large-scale \textbf{telecommunications cybersecurity platform}, improving scalability and enhancing user experience through \textbf{software architectural refactoring}, cloud integration, and automation to strengthen \textbf{service reliability}. 
+			\item \footnotesize Modernized a large-scale \textbf{telecommunications cybersecurity platform}, improving
+			scalability and enhancing user experience through \textbf{software architectural refactoring}, cloud
+			integration, and automation to strengthen \textbf{service reliability}.
 		\end{itemize}
-		
-		\vspace{10pt}\par
+
+		\vspace{8pt}\par
 		\cvsection{Personal \& Academic Projects}
-		
-		\cvproject{\href{https://github.com/bGuzzo/msc-ai-ml-thesis-anomaly-detection}{MSc Thesis: Anomaly Detection with Deep Autoencoders}}
-		\begin{itemize}[leftmargin=*, nosep]
-			\item \footnotesize Developed a novel Autoencoder (AE-SAD) for semi-supervised anomaly detection, significantly improving accuracy (AUC) and reducing training time by addressing class imbalance.
+
+		\begin{itemize}[leftmargin=*, nosep, itemsep=4pt]
+			\item \footnotesize \textbf{\href{https://github.com/bGuzzo/msc-ai-ml-thesis-anomaly-detection}{MSc Thesis:
+			Anomaly Detection with Deep Autoencoders}}: developed AE-SAD, a semi-supervised autoencoder for imbalanced
+			data, and evaluated how under-sampling strategies change its accuracy (AUC) and training time.
+
+			\item \footnotesize \textbf{\href{https://github.com/bGuzzo/air-kv-llama.cpp}{air-kv-llama.cpp}}: built and
+			evaluated a custom KV-cache sharing map in C++ on top of \textbf{llama.cpp}, to raise the throughput of
+			offline LLM inference through quantization.
+
+			\item \footnotesize \textbf{\href{https://github.com/bGuzzo/fin-at}{Fin-AT}}: wrote a financial
+			autoregressive transformer in \textbf{Rust} with \textbf{tch} and \textbf{Polars}, with RoPE attention,
+			adaptive MSE training, and a simulated-portfolio validation metric.
+
+			\item \footnotesize \textbf{\href{https://github.com/bGuzzo/swe-skill}{swe-skill}}: released an Agent
+			Skills package that makes AI coding agents follow a strict software-engineering style, with ASD-STE100
+			English, design patterns, and layered architecture.
+
+			\item \footnotesize \textit{Placeholder: add the next project here.}
+
 		\end{itemize}
-		
-		\vspace{5pt}
-		\cvproject{\href{https://github.com/bGuzzo/transformer-gnn-link-prediction}{Transformer-GNN for Link Prediction}}
-		\begin{itemize}[leftmargin=*, nosep]
-			\item \footnotesize Engineered a scalable data pipeline for large-scale graph dataset generation from Wikipedia. Trained and assessed Graph Attention Network (GAT) models for link prediction.
-		\end{itemize}
-		
+
 		\vspace{10pt}\par
 		\cvsection{Education}
-		
+
 		\cvsubsection{MSc, AI \& ML Engineering}{Oct 2022 -- July 2025}{UNICAL, Rende (CS), Italy}
 		\cvsubsection{BSc, Computer Engineering}{Oct 2018 -- June 2022}{UNICAL, Rende (CS), Italy}
-		
+
 	\end{minipage}%
 	\hfill%
 	\begin{minipage}[t]{0.32\linewidth}
 		\vspace{0pt} % Top-align
-		
+
 		%---------------- RIGHT COLUMN ----------------
 		\begin{center}
 			\begin{tikzpicture}
@@ -140,17 +179,16 @@
 			\end{tikzpicture}
 		\end{center}
 		\vspace{4pt}
-		
+
 		\begin{tabularx}{\linewidth}{@{}lX@{}}
 			\faBirthdayCake & 13 Jan 2000 \\
 			\faPhone & +393398305458 \\
 			\faEnvelope & \href{mailto:brunoguzzo18@gmail.com}{brunoguzzo18@gmail.com} \\
 			\faGithub & \href{https://github.com/bGuzzo}{github.com/bGuzzo} \\
 			\faLinkedin & \href{https://www.linkedin.com/in/guzzobruno/}{linkedin.com/in/guzzobruno} \\
-			\faLink & \href{https://huggingface.co/bguzzo2k}{huggingface.co/bguzzo2k} \\
 		\end{tabularx}
 		\vspace{10pt}
-		
+
 		\cvsection{Soft Skills}
 		\begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
 			\footnotesize
@@ -160,7 +198,7 @@
 			\item Agile Methodologies (Scrum)
 		\end{itemize}
 		\vspace{10pt}
-		
+
 		\cvsection{Technical Skills}
 
 		{\bfseries Amazon Web Services}
@@ -170,7 +208,7 @@
 			\item \textbf{Tools}: CDK, CloudFormation, AWS CLI
 		\end{itemize}
 		\vspace{6pt}
-		
+
 		{\bfseries Google Cloud}
 		\begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
 			\footnotesize
@@ -178,15 +216,15 @@
 			\item \textbf{Data/Infra}: BigQuery, SQL, VPC, IAM, Pub/Sub, Cloud Task, Firestore
 		\end{itemize}
 		\vspace{6pt}
-		
+
 		{\bfseries AI \& Machine Learning}
 		\begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
 			\footnotesize
-			\item \textbf{Tools}: PyTorch, Langchain, Hugging Face, NumPy, Scikit-learn
-			\item \textbf{Concepts}: LLM, RAG, NLP, Fine-Tuning, GNNs, Anomaly Detection
+			\item \textbf{Tools}: PyTorch, Langchain, NumPy, Scikit-learn
+			\item \textbf{Concepts}: LLM, RAG, NLP, Fine-Tuning, KV-Cache, Quantization
 		\end{itemize}
 		\vspace{6pt}
-		
+
 		{\bfseries DevOps}
 		\begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
 			\footnotesize
@@ -196,24 +234,24 @@
 			\item \textbf{Others}: Linux, Git, Bash scripting, NginX
 		\end{itemize}
 		\vspace{6pt}
-		
+
 		{\bfseries Software Development}
 		\begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
 			\footnotesize
-			\item \textbf{Languages}: Python, Java, C, JavaScript, Typescript, Dart, SQL
+			\item \textbf{Languages}: Python, Java, C, C++, Rust, JavaScript, Typescript, Dart, SQL
 			\item \textbf{Frameworks}: Spring Boot, Hibernate, JPA, Flask, Django, SQLAlchemy Angular, React, Flutter
 			\item \textbf{Testing}: Selenium, Junit, PyTest
 			\item \textbf{Databases}: PostgreSQL, MySQL, NoSQL
 			\item \textbf{Others}: Jira, Sprint Planning, Cloud-Native, Design Patterns, Keycloak
 		\end{itemize}
 		\vspace{10pt}
-		
+
 		\cvsection{Languages}
 		\begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
 			\item \textbf{Italian}: Native
 			\item \textbf{English}: B2, Cambridge certified
 		\end{itemize}
-		
+
 	\end{minipage}
-	
+
 \end{document}
