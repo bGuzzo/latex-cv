@@ -45,3 +45,17 @@ latex-cv/
 ├── README.md            This file
 └── .gitignore           Ignores the LaTeX build files
 ```
+
+---
+
+## How To Use It
+
+Edit `bruno-guzzo-cv.tex` to change the CV content. Then build the PDF with `latexmk`:
+
+```
+latexmk -pdf -interaction=nonstopmode -halt-on-error bruno-guzzo-cv.tex
+```
+
+The command writes `bruno-guzzo-cv.pdf` in the repo root. Use `latexmk -c` to remove the auxiliary files. This command keeps `bruno-guzzo-cv.pdf`.
+
+You need a TeX distribution that contains `pdflatex`, `latexmk`, and the packages in the preamble of `bruno-guzzo-cv.tex`. TeX Live and MacTeX contain all of them.
