@@ -17,6 +17,7 @@
 \definecolor{sectionblue}{rgb}{0.1, 0.3, 0.6}
 \definecolor{linkblue}{rgb}{0.0, 0.32, 0.68}
 \newcommand{\cvlink}[2]{\href{#1}{\textcolor{linkblue}{\underline{\textit{#2}}}}}
+\newcommand{\clientlink}[2]{\href{#1}{\textcolor{linkblue}{\underline{#2}}}}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 
@@ -65,46 +66,42 @@
 		{\cvlink{https://www.reply.com/go-reply/en}{Go Reply, Turin}}
 
 		\begin{itemize}[leftmargin=*, nosep]
-			% Advisory & business development + FAO Mgmt (merged) — most senior: business/strategy scope
-			\item \footnotesize Advised clients on \textbf{AI and agent-based system} integration and Google Cloud
-			adoption via \textbf{custom-tailored RFP solutions}, increasing Vertex AI adoption by \textbf{30\%};
-			managed \textbf{strategic client engagement} and \textbf{resource allocation} that mobilized
-			\textbf{20\%} of the BU workforce and drove \textbf{30\%} of unit profitability.
+			% FAO — FAOLEX / CITESLEX (advisory + build)
+			\item \footnotesize Migrated \clientlink{https://www.fao.org/home/en/}{FAO}'s legacy legal services to
+			\textbf{Vertex AI} and \textbf{BigQuery}, advising on \textbf{custom-tailored RFP solutions} that raised
+			Vertex AI adoption by \textbf{30\%}, then built
+			\clientlink{https://www.fao.org/faolex/en/}{FAOLEX} and
+			\clientlink{https://citeslex.fao.org/en}{CITESLEX} \textbf{search} and \textbf{RAG} on a concurrent
+			ingestion pipeline \textbf{94\%} faster via serverless \textbf{Cloud Task} and \textbf{Cloud Run}.
 
-			% MISE - BIANCA + Infarm (merged) — cross-organisation programme lead
+			% IEO / MIMIT — BIANCA
 			\vspace{5pt}
-			\item \footnotesize Coordinated a multi-company effort to gather customer requirements for a
-			\textbf{research-oriented healthcare platform} enabling centralized clinical and genomic
-			\textbf{data retrieval}, leading the \textbf{functional analysis}, \textbf{cloud-native architecture}
-			and sprint planning through delivery; led the \textbf{agri-food platform migration to Google Cloud}
-			on a \textbf{Terraform} and \textbf{GCP Fabric} foundation. Reduced infrastructural fixed-costs by
+			\item \footnotesize Led the \textbf{functional analysis} and \textbf{cloud-native architecture} of
+			\cvlink{https://www.reply.com/en/newsroom/news/ieo-and-laife-reply-join-forces-to-digitalise-the-biobank-through-artificial-intelligence}{BIANCA},
+			Italy's first AI-based digital biobank, for \clientlink{https://www.ieo.it/en/}{IEO} under the
+			\clientlink{https://www.mimit.gov.it/en}{MIMIT}
+			\textit{Accordi per l'Innovazione} programme, from requirements to sprint planning.
+
+			% Azimut Yachts
+			\vspace{5pt}
+			\item \footnotesize Directed a cross-functional team shipping the
+			\clientlink{https://azimutyachts.com/en/azimut-yachts-app/}{Azimut Yachts} \textbf{B2C mobile app} to the
+			App Store and Google Play, with a \textbf{Gen-AI RAG chat-bot}, digital documentation and multi-cloud
+			\textbf{CRM integration} on serverless \textbf{micro-services} via \textbf{Google Pub/Sub}; mentored the
+			engineers and cut code-review time by \textbf{60\%}.
+
+			% FAO — Infarm
+			\vspace{5pt}
+			\item \footnotesize Migrated \clientlink{https://infarm.fao.org/}{Infarm} to \textbf{Google Cloud} on a
+			\textbf{Terraform} and \textbf{GCP Fabric} foundation, cutting infrastructural fixed-costs by
 			\textbf{30\%}.
 
-			% Azimut — directed a cross-functional delivery team
+			% Fondazione Agnelli — Futuri
 			\vspace{5pt}
-			\item \footnotesize Directed a cross-functional team of developers in delivering a \textbf{B2C
-			cloud-native mobile application} with a \textbf{Gen-AI RAG chat-bot}, digital documentation access and
-			multi-cloud \textbf{CRM integration}, on serverless \textbf{micro-services} coordinated via
-			\textbf{Google Pub/Sub} to enforce \textbf{fault isolation} and scalability.
-
-			% FAO + Dev/Ops (merged) — hands-on technical design and implementation
-			\vspace{5pt}
-			\item \footnotesize Designed and implemented a scalable \textbf{legal treaties search engine} and
-			\textbf{RAG solution} on \textbf{Vertex AI} and \textbf{BigQuery}, improving data processing speed by
-			\textbf{94\%} through a serverless master/worker architecture on \textbf{Cloud Task} and
-			\textbf{Cloud Run}; built multi-stage \textbf{CI/CD} with \textbf{Cloud Build}, \textbf{Docker} and
-			\textbf{Cloud Run}, gated by \textbf{JUnit}, \textbf{PyTest} and \textbf{Selenium} suites.
-
-			% Development — team enablement and mentoring
-			\vspace{5pt}
-			\item \footnotesize Mentored junior engineers, promoted \textbf{agile best practices} through
-			knowledge-sharing events and \textbf{sprint reviews}, decreasing code-review time by \textbf{60\%}.
-
-			% Vodafone (kept as candidate for removal — not merged into the active plan)
-			% \vspace{5pt}
-			% \item \footnotesize Modernized a large-scale \textbf{telecommunications cybersecurity platform}, improving
-			% scalability and enhancing user experience through \textbf{software architectural refactoring}, cloud
-			% integration, and automation to strengthen \textbf{service reliability}.
+			\item \footnotesize Delivered the
+			\cvlink{https://www.fondazioneagnelli.it/progetti/futuri-il-tuo-percorso-di-orientamento/}{Futuri}
+			learning platform for \clientlink{https://www.fondazioneagnelli.it/en/}{Fondazione Agnelli}, keeping
+			\textbf{GDPR} compliance through strict \textbf{IAM policies} and region locks in \textbf{Terraform}.
 		\end{itemize}
 
 		\vspace{8pt}\par
