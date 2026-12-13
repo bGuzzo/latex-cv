@@ -15,6 +15,8 @@
 \usetikzlibrary{shapes.geometric}
 
 \definecolor{sectionblue}{rgb}{0.1, 0.3, 0.6}
+\definecolor{linkblue}{rgb}{0.0, 0.32, 0.68}
+\newcommand{\cvlink}[2]{\href{#1}{\textcolor{linkblue}{\underline{\textit{#2}}}}}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 
@@ -50,7 +52,7 @@
 		\cvsection{Work Experience}
 
 		\jobsection{\textbf{System Engineer}}{April 2026 -- Present}%
-		{\href{https://aws.amazon.com/}{AWS (EUSC, Managed Operations), Dublin}}
+		{\cvlink{https://aws.amazon.com/}{AWS (EUSC, Managed Operations), Dublin}}
 		\begin{itemize}[leftmargin=*, nosep]
 			\item \footnotesize Providing system engineering and operational support within the \textbf{European Union
 			Sovereignty Cloud (EUSC)} Managed Operations, ensuring high availability and compliance for critical
@@ -59,104 +61,76 @@
 		\end{itemize}
 
 		\vspace{7pt}
-		\jobsection{\textbf{AI Specialist} (Mid-Senior Consultant)}{January 2025 -- April 2026}%
-		{\href{https://www.reply.com/go-reply/en}{Go Reply, Turin}}
+		\jobsection{\textbf{Consultant III} (Cloud \& AI Engineering)}{June 2022 -- April 2026}%
+		{\cvlink{https://www.reply.com/go-reply/en}{Go Reply, Turin}}
 
 		\begin{itemize}[leftmargin=*, nosep]
-			% MISE - BIANCA
-			\item \footnotesize Coordinated a multi-company effort to gather customer requirements for a
-			\textbf{research-oriented healthcare platform}, enabling centralized and rapid clinical or genomic
-			\textbf{data retrieval}. Lead project key phases form defining a complete \textbf{functional analysis}
-			document, design a \textbf{cloud-native architecture} and implementation throught sprint planning.
-
-			% Azimut
-			\vspace{5pt}
-			\item \footnotesize Directed a cross-functional team of developers in delivering a \textbf{B2C cloud-native
-			mobile application} enabling after-sales support, digital documentation access via \textbf{Gen-AI RAG
-			chat-bot} and seamless multi-cloud \textbf{CRM integration}. Guided the adoption of a distributed
-			serverless \textbf{micro-services} architecture coordinated using \textbf{Google Pub/Sub} to enforce
-			\textbf{fault isolation} and scalability.
-
-			% FAO
-			\vspace{5pt}
-			\item \footnotesize Designed and implemented a scalable \textbf{legal treaties search engine} and
-			\textbf{RAG solution} using \textbf{Vertex AI} and \textbf{BigQuery} with a highly efficient and concurrent
-			data ingestion pipeline, enabling insight generation and optimization of customer workflow.
-			Successfully improved data processing speed by \textbf{94\%} after adopting a serverless cloud-native
-			master/worker architecture relying on \textbf{Cloud Task} and \textbf{Cloud Run} for concurrent workloads
-			distribution.
-
-			% Advisory & business development
-			\vspace{5pt}
-			\item \footnotesize Advised clients on \textbf{AI and agent-based system} integration, facilitating the
-			adoption of Google Cloud enterprise ecosystem via \textbf{custom-tailored RFP solutions} to improve
-			critical business processes.
-			Increased client adoption rate of Vertex AI by \textbf{30\%}.
-
-			% FAO Mgmt
-			\vspace{5pt}
-			\item \footnotesize Managed \textbf{strategic client engagement} within the global development industry,
-			coordinating \textbf{multi-project cloud advisory} and \textbf{resource allocation} that mobilized
+			% Advisory & business development + FAO Mgmt (merged) — most senior: business/strategy scope
+			\item \footnotesize Advised clients on \textbf{AI and agent-based system} integration and Google Cloud
+			adoption via \textbf{custom-tailored RFP solutions}, increasing Vertex AI adoption by \textbf{30\%};
+			managed \textbf{strategic client engagement} and \textbf{resource allocation} that mobilized
 			\textbf{20\%} of the BU workforce and drove \textbf{30\%} of unit profitability.
 
-			% Development
+			% MISE - BIANCA + Infarm (merged) — cross-organisation programme lead
 			\vspace{5pt}
-			\item \footnotesize Mentored junior engineers, \textbf{promoted agile best practices} through
-			knowledge-sharing events, and \textbf{coordinated sprint reviews} and retrospectives to accelerate team
-			performance and continuous improvement.
-			Successfully decreased code-review time by \textbf{60\%}.
-		\end{itemize}
+			\item \footnotesize Coordinated a multi-company effort to gather customer requirements for a
+			\textbf{research-oriented healthcare platform} enabling centralized clinical and genomic
+			\textbf{data retrieval}, leading the \textbf{functional analysis}, \textbf{cloud-native architecture}
+			and sprint planning through delivery; led the \textbf{agri-food platform migration to Google Cloud}
+			on a \textbf{Terraform} and \textbf{GCP Fabric} foundation. Reduced infrastructural fixed-costs by
+			\textbf{30\%}.
 
-		\vspace{6pt}
-		\jobsection{\textbf{Cloud Engineer} (Consultant)}{June 2022 -- December 2024}%
-		{\href{https://www.reply.com/go-reply/en}{Go Reply, Turin}}
-		\begin{itemize}[leftmargin=*, nosep]
-
-			% Infarm
-			\item \footnotesize Contributed to the development of a digital platform for the \textbf{agriculture and
-			food sector}, enhancing \textbf{data collection and analytics} capabilities to support evidence-based
-			decision-making on sustainable farming and antimicrobial resistance.
-			Lead the platform \textbf{migration to Google Cloud} relying on IAC best-practices as full
-			\textbf{Terraform foundation} and \textbf{GCP Fabric} modules to ensure custom service configuration and
-			resources tracking.
-			Successfully reduced infrastructural fixed-costs by \textbf{30\%}.
-
-			% Dev/Ops
+			% Azimut — directed a cross-functional delivery team
 			\vspace{5pt}
-			\item \footnotesize Designed efficient multi-stage \textbf{Git-Hub} and \textbf{Git-Lab CI/CD pipeline} for
-			quickest application deployment to production using \textbf{Cloud Build} for \textbf{Docker} image building
-			and a fine-grained configured \textbf{Cloud Run} instance (or Firebase hosting) for computing. Bug-free
-			releases are accomplished leveraging a comprehensive test-cases suite targeting both back-end, using
-			\textbf{Junit} or \textbf{PyTest}, and front-end, using \textbf{Selenium} to mimic end-user actions.
+			\item \footnotesize Directed a cross-functional team of developers in delivering a \textbf{B2C
+			cloud-native mobile application} with a \textbf{Gen-AI RAG chat-bot}, digital documentation access and
+			multi-cloud \textbf{CRM integration}, on serverless \textbf{micro-services} coordinated via
+			\textbf{Google Pub/Sub} to enforce \textbf{fault isolation} and scalability.
 
-			% Vodafone
+			% FAO + Dev/Ops (merged) — hands-on technical design and implementation
 			\vspace{5pt}
-			\item \footnotesize Modernized a large-scale \textbf{telecommunications cybersecurity platform}, improving
-			scalability and enhancing user experience through \textbf{software architectural refactoring}, cloud
-			integration, and automation to strengthen \textbf{service reliability}.
+			\item \footnotesize Designed and implemented a scalable \textbf{legal treaties search engine} and
+			\textbf{RAG solution} on \textbf{Vertex AI} and \textbf{BigQuery}, improving data processing speed by
+			\textbf{94\%} through a serverless master/worker architecture on \textbf{Cloud Task} and
+			\textbf{Cloud Run}; built multi-stage \textbf{CI/CD} with \textbf{Cloud Build}, \textbf{Docker} and
+			\textbf{Cloud Run}, gated by \textbf{JUnit}, \textbf{PyTest} and \textbf{Selenium} suites.
+
+			% Development — team enablement and mentoring
+			\vspace{5pt}
+			\item \footnotesize Mentored junior engineers, promoted \textbf{agile best practices} through
+			knowledge-sharing events and \textbf{sprint reviews}, decreasing code-review time by \textbf{60\%}.
+
+			% Vodafone (kept as candidate for removal — not merged into the active plan)
+			% \vspace{5pt}
+			% \item \footnotesize Modernized a large-scale \textbf{telecommunications cybersecurity platform}, improving
+			% scalability and enhancing user experience through \textbf{software architectural refactoring}, cloud
+			% integration, and automation to strengthen \textbf{service reliability}.
 		\end{itemize}
 
 		\vspace{8pt}\par
 		\cvsection{Personal \& Academic Projects}
 
 		\begin{itemize}[leftmargin=*, nosep, itemsep=4pt]
-			\item \footnotesize \textbf{\href{https://github.com/bGuzzo/msc-ai-ml-thesis-anomaly-detection}{MSc Thesis:
-			Anomaly Detection with Deep Autoencoders}}: developed AE-SAD, a semi-supervised autoencoder for imbalanced
-			data, and evaluated how under-sampling strategies change its accuracy (AUC) and training time.
+			\item \footnotesize \cvlink{https://github.com/bGuzzo/air-kv-llama.cpp}{Air-KV}: 
+			a \href{https://github.com/ggml-org/llama.cpp}{llama.cpp} fork that implements a
+			\textbf{cross-layer KV-cache sharing map} for dense \textbf{Qwen3.5} on \textbf{Apple Silicon}.
+			Cuts KV-cache \textbf{RAM} usage by up to \textbf{$\sim$50\%} (8 $\rightarrow$ 4 attention caches
+			at 4K context) at a contained cost in model quality on \textbf{Qwen3.5-9B}, where WikiText-2
+			\textbf{perplexity} moves from \textbf{8.4} to \textbf{12.2}. Preserves model capabilities
+			while pushing the frontier of local inference.
 
-			\item \footnotesize \textbf{\href{https://github.com/bGuzzo/air-kv-llama.cpp}{air-kv-llama.cpp}}: built and
-			evaluated a custom KV-cache sharing map in C++ on top of \textbf{llama.cpp}, to raise the throughput of
-			offline LLM inference through quantization.
+			\item \footnotesize \cvlink{https://github.com/bGuzzo/fin-at}{Fin-AT}: a financial
+			\textbf{time-series transformer} in \textbf{Rust} with \textbf{tch} and \textbf{Polars}
+			that bulk-predicts \textbf{45} forward candles from \textbf{120} sessions. Its built-in
+			\textbf{portfolio simulator} evaluates allocation and \textbf{ROI} through normalized
+			\textbf{positive-return weights}, reaching \textbf{36.8\%} simulated profit on
+			\textbf{NVDA, AAPL} (2024--2026) against a \textbf{40.8\%} oracle and a \textbf{31.8\%}
+			cap-weighted baseline, showing the model keeps an edge.
 
-			\item \footnotesize \textbf{\href{https://github.com/bGuzzo/fin-at}{Fin-AT}}: wrote a financial
-			autoregressive transformer in \textbf{Rust} with \textbf{tch} and \textbf{Polars}, with RoPE attention,
-			adaptive MSE training, and a simulated-portfolio validation metric.
-
-			\item \footnotesize \textbf{\href{https://github.com/bGuzzo/swe-skill}{swe-skill}}: released an Agent
-			Skills package that makes AI coding agents follow a strict software-engineering style, with ASD-STE100
-			English, design patterns, and layered architecture.
-
-			\item \footnotesize \textit{Placeholder: add the next project here.}
+			\item \footnotesize \cvlink{https://github.com/bGuzzo/swe-skill}{SWE-Skill}: a production-ready
+			\textbf{Agent Skills} that enforces strict guidelines and \textbf{adversarial review} following
+			the \textbf{Amazon} agentic development workflow, with \textbf{design patterns} and \textbf{code style}
+			enforced by \textbf{few-shot examples}.
 
 		\end{itemize}
 
@@ -164,6 +138,13 @@
 		\cvsection{Education}
 
 		\cvsubsection{MSc, AI \& ML Engineering}{Oct 2022 -- July 2025}{UNICAL, Rende (CS), Italy}
+		\begin{itemize}[leftmargin=*, nosep]
+			\item \footnotesize \textbf{Thesis}:
+			\cvlink{https://github.com/bGuzzo/msc-ai-ml-thesis-anomaly-detection}{Anomaly Detection with Deep AEs}. Built AE-SAD, a semi-supervised autoencoder for imbalanced data, and tested
+			under-sampling effects.
+		\end{itemize}
+		\vspace{3pt}
+
 		\cvsubsection{BSc, Computer Engineering}{Oct 2018 -- June 2022}{UNICAL, Rende (CS), Italy}
 
 	\end{minipage}%
