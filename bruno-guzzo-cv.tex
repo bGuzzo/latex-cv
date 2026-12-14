@@ -16,8 +16,9 @@
 
 \definecolor{sectionblue}{rgb}{0.1, 0.3, 0.6}
 \definecolor{linkblue}{rgb}{0.0, 0.32, 0.68}
-\newcommand{\cvlink}[2]{\href{#1}{\textcolor{linkblue}{\underline{\textit{#2}}}}}
-\newcommand{\clientlink}[2]{\href{#1}{\textcolor{linkblue}{\underline{#2}}}}
+\newcommand{\cvlink}[2]{\href{#1}{\textcolor{linkblue}{\underline{\textbf{#2}}}}}
+% single style everywhere: alias kept so existing call sites stay valid
+\newcommand{\clientlink}[2]{\cvlink{#1}{#2}}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 
@@ -32,7 +33,7 @@
 }
 
 \newcommand{\jobsection}[3]{%
-	\par {\normalsize #1} \hfill {\bfseries #2} \par {\textit{#3}} \vspace{3pt}
+	\par {\normalsize #1} \hfill {\bfseries #2} \par {#3} \vspace{3pt}
 }
 
 \begin{document}
@@ -52,13 +53,42 @@
 		%---------------- LEFT COLUMN ----------------
 		\cvsection{Work Experience}
 
-		\jobsection{\textbf{System Engineer}}{April 2026 -- Present}%
-		{\cvlink{https://aws.amazon.com/}{AWS (EUSC, Managed Operations), Dublin}}
+		\jobsection{\textbf{System Engineer I}}{April 2026 -- Present}%
+		{\cvlink{https://aws.amazon.com/}{AWS (EUSC, MO), Dublin}}
 		\begin{itemize}[leftmargin=*, nosep]
-			\item \footnotesize Providing system engineering and operational support within the \textbf{European Union
-			Sovereignty Cloud (EUSC)} Managed Operations, ensuring high availability and compliance for critical
-			infrastructure. Responsible for managing and scaling \textbf{Amazon DynamoDB} and \textbf{Amazon Redshift}
-			clusters.
+			% AWS — role summary + on-call / SRE (merged)
+			\item \footnotesize Deliver system engineering and operational support across \textbf{EUSC Managed
+			Operations}, operating \textbf{Amazon DynamoDB}, \textbf{Amazon Redshift} and internal transactional
+			services, and cover the \textbf{SRE on-call} rotation for \textbf{high-severity incident response}.
+			Triage runs through \textbf{RCA}, with \textbf{AI-assisted investigation} widening diagnostic coverage,
+			and follow-up work absorbed before it lands on service teams, who hold no \textbf{EUSC region access}
+			from outside the EU.
+
+			% AWS — Redshift Multi-AZ in EUSC
+			\vspace{5pt}
+			\item \footnotesize Delivered
+			\clientlink{https://docs.aws.amazon.com/redshift/latest/mgmt/managing-cluster-multi-az.html}{Redshift
+			Multi-AZ} for the \textbf{EUSC region build}, owning \textbf{configuration and deployment} end-to-end.
+			Traced a \textbf{low-severity proxy alarm} back to the missing feature, drove the fix to release, and
+			turned a latent \textbf{single-AZ} risk into a \textbf{resilient milti-cluster implementation}, 
+			shielding EUSC customers from \textbf{single AZ failure} and keeping their workloads continuously available.
+
+			% AWS — DynamoDB Substrate DNS
+			\vspace{5pt}
+			\item \footnotesize Owned \textbf{DynamoDB Substrate DNS} misconfiguration incident end-to-end, from
+			\textbf{first response to patch delivery}. Held the bar on high standards to review and harden the
+			intra-service \textbf{DNS allowlisting} project, sourcing a \textbf{centralized source of truth} instead
+			of allowlisting endpoints \textbf{unavailable in EUSC}.
+
+			% internal — operational efficiency initiative (name withheld: not public)
+			\vspace{5pt}
+			\item \footnotesize Took an \textbf{internal operational efficiency initiative} from \textbf{R\&D}
+			through \textbf{functional analysis} to production, writing and implementing a
+			\textbf{semi-supervised technique} that clusters services tickets and surfaces \textbf{recurring,
+			cross-team issues}, turning them into business decisions. Shipped it as a \textbf{lightweight dashboard}
+			showing \textbf{effort intensity} as hours per ownership, so leadership can read team workload at a
+			glance.
+
 		\end{itemize}
 
 		\vspace{7pt}
@@ -70,8 +100,8 @@
 			\item \footnotesize Migrated \clientlink{https://www.fao.org/home/en/}{FAO}'s legacy legal services to
 			\textbf{Vertex AI} and \textbf{BigQuery}, advising on \textbf{custom-tailored RFP solutions} that raised
 			Vertex AI adoption by \textbf{30\%}, then built
-			\clientlink{https://www.fao.org/faolex/en/}{FAOLEX} and
-			\clientlink{https://citeslex.fao.org/en}{CITESLEX} \textbf{search} and \textbf{RAG} on a concurrent
+			\clientlink{https://www.fao.org/faolex/en/}{FAO-LEX} and
+			\clientlink{https://citeslex.fao.org/en}{CITES-LEX} \textbf{search} \textbf{RAG} on a concurrent
 			ingestion pipeline \textbf{94\%} faster via serverless \textbf{Cloud Task} and \textbf{Cloud Run}.
 
 			% IEO / MIMIT — BIANCA
@@ -105,11 +135,11 @@
 		\end{itemize}
 
 		\vspace{8pt}\par
-		\cvsection{Personal \& Academic Projects}
+		\cvsection{Projects}
 
 		\begin{itemize}[leftmargin=*, nosep, itemsep=4pt]
 			\item \footnotesize \cvlink{https://github.com/bGuzzo/air-kv-llama.cpp}{Air-KV}: 
-			a \href{https://github.com/ggml-org/llama.cpp}{llama.cpp} fork that implements a
+			a \clientlink{https://github.com/ggml-org/llama.cpp}{llama.cpp} fork that implements a
 			\textbf{cross-layer KV-cache sharing map} for dense \textbf{Qwen3.5} on \textbf{Apple Silicon}.
 			Cuts KV-cache \textbf{RAM} usage by up to \textbf{$\sim$50\%} (8 $\rightarrow$ 4 attention caches
 			at 4K context) at a contained cost in model quality on \textbf{Qwen3.5-9B}, where WikiText-2
@@ -128,6 +158,9 @@
 			\textbf{Agent Skills} that enforces strict guidelines and \textbf{adversarial review} following
 			the \textbf{Amazon} agentic development workflow, with \textbf{design patterns} and \textbf{code style}
 			enforced by \textbf{few-shot examples}.
+
+			% TODO — Pico-GPT: replace the URL below, it does not resolve yet (404 on 2026-12-14)
+			\item \footnotesize \cvlink{https://github.com/bGuzzo/pico-gpt}{Pico-GPT}: 
 
 		\end{itemize}
 
@@ -161,9 +194,9 @@
 		\begin{tabularx}{\linewidth}{@{}lX@{}}
 			\faBirthdayCake & 13 Jan 2000 \\
 			\faPhone & +393398305458 \\
-			\faEnvelope & \href{mailto:brunoguzzo18@gmail.com}{brunoguzzo18@gmail.com} \\
-			\faGithub & \href{https://github.com/bGuzzo}{github.com/bGuzzo} \\
-			\faLinkedin & \href{https://www.linkedin.com/in/guzzobruno/}{linkedin.com/in/guzzobruno} \\
+			\faEnvelope & \clientlink{mailto:brunoguzzo18@gmail.com}{brunoguzzo18} \\
+			\faGithub & \clientlink{https://github.com/bGuzzo}{bGuzzo} \\
+			\faLinkedin & \clientlink{https://www.linkedin.com/in/guzzobruno/}{brunoguzzo} \\
 		\end{tabularx}
 		\vspace{10pt}
 
@@ -179,6 +212,16 @@
 
 		\cvsection{Technical Skills}
 
+		{\bfseries AI \& Machine Learning}
+		\begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
+			\footnotesize
+			\item \textbf{Workflows}: Spec-driven development, Agent harnessing, Agent orchestration
+			\item \textbf{Agentic Ops}: Incident resolution, Agent builds, Guardrails, Observability
+			\item \textbf{Tools}: PyTorch, Langchain, NumPy, Scikit-learn, Llama.cpp
+			\item \textbf{Topics}: LLM, RAG, NLP, Fine-Tuning, KV-Cache, Quantization
+		\end{itemize}
+		\vspace{6pt}
+
 		{\bfseries Amazon Web Services}
 		\begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
 			\footnotesize
@@ -192,14 +235,6 @@
 			\footnotesize
 			\item \textbf{Compute/AI}: Cloud Run, Functions, Vertex AI, Gemini, BigQuery ML
 			\item \textbf{Data/Infra}: BigQuery, SQL, VPC, IAM, Pub/Sub, Cloud Task, Firestore
-		\end{itemize}
-		\vspace{6pt}
-
-		{\bfseries AI \& Machine Learning}
-		\begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
-			\footnotesize
-			\item \textbf{Tools}: PyTorch, Langchain, NumPy, Scikit-learn
-			\item \textbf{Concepts}: LLM, RAG, NLP, Fine-Tuning, KV-Cache, Quantization
 		\end{itemize}
 		\vspace{6pt}
 
