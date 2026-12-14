@@ -7,6 +7,8 @@
 \usepackage{fontawesome5}
 \usepackage{tabularx}
 \usepackage{enumitem}
+% no hyphenation: keeps every token whole in the PDF text layer (ATS-safe)
+\hyphenpenalty=10000 \exhyphenpenalty=10000 \emergencystretch=3em
 \usepackage{graphicx}
 \usepackage[hidelinks]{hyperref}
 \usepackage{amsmath}
@@ -44,7 +46,7 @@
 		\vspace{2pt}
 		{\large \textbf{System Engineer} | AI \& ML Specialist}
 	\end{center}
-%	\vspace{5pt}
+%	\vspace{3pt}
 
 	%---------------- TWO-COLUMN LAYOUT USING MINIPAGE (70-30) ----------------
 	\begin{minipage}[t]{0.65\linewidth}
@@ -65,23 +67,23 @@
 			from outside the EU.
 
 			% AWS — Redshift Multi-AZ in EUSC
-			\vspace{5pt}
+			\vspace{3pt}
 			\item \footnotesize Delivered
 			\clientlink{https://docs.aws.amazon.com/redshift/latest/mgmt/managing-cluster-multi-az.html}{Redshift
 			Multi-AZ} for the \textbf{EUSC region build}, owning \textbf{configuration and deployment} end-to-end.
 			Traced a \textbf{low-severity proxy alarm} back to the missing feature, drove the fix to release, and
-			turned a latent \textbf{single-AZ} risk into a \textbf{resilient milti-cluster implementation}, 
+			turned a latent \textbf{single-AZ} risk into a \textbf{resilient multi-cluster implementation}, 
 			shielding EUSC customers from \textbf{single AZ failure} and keeping their workloads continuously available.
 
 			% AWS — DynamoDB Substrate DNS
-			\vspace{5pt}
+			\vspace{3pt}
 			\item \footnotesize Owned \textbf{DynamoDB Substrate DNS} misconfiguration incident end-to-end, from
 			\textbf{first response to patch delivery}. Held the bar on high standards to review and harden the
 			intra-service \textbf{DNS allowlisting} project, sourcing a \textbf{centralized source of truth} instead
 			of allowlisting endpoints \textbf{unavailable in EUSC}.
 
 			% internal — operational efficiency initiative (name withheld: not public)
-			\vspace{5pt}
+			\vspace{3pt}
 			\item \footnotesize Took an \textbf{internal operational efficiency initiative} from \textbf{R\&D}
 			through \textbf{functional analysis} to production, writing and implementing a
 			\textbf{semi-supervised technique} that clusters services tickets and surfaces \textbf{recurring,
@@ -91,7 +93,7 @@
 
 		\end{itemize}
 
-		\vspace{7pt}
+		\vspace{4pt}
 		\jobsection{\textbf{Consultant III} (Cloud \& AI Engineering)}{June 2022 -- April 2026}%
 		{\cvlink{https://www.reply.com/go-reply/en}{Go Reply, Turin}}
 
@@ -105,7 +107,7 @@
 			ingestion pipeline \textbf{94\%} faster via serverless \textbf{Cloud Task} and \textbf{Cloud Run}.
 
 			% IEO / MIMIT — BIANCA
-			\vspace{5pt}
+			\vspace{3pt}
 			\item \footnotesize Led the \textbf{functional analysis} and \textbf{cloud-native architecture} of
 			\cvlink{https://www.reply.com/en/newsroom/news/ieo-and-laife-reply-join-forces-to-digitalise-the-biobank-through-artificial-intelligence}{BIANCA},
 			Italy's first AI-based digital biobank, for \clientlink{https://www.ieo.it/en/}{IEO} under the
@@ -113,7 +115,7 @@
 			\textit{Accordi per l'Innovazione} programme, from requirements to sprint planning.
 
 			% Azimut Yachts
-			\vspace{5pt}
+			\vspace{3pt}
 			\item \footnotesize Directed a cross-functional team shipping the
 			\clientlink{https://azimutyachts.com/en/azimut-yachts-app/}{Azimut Yachts} \textbf{B2C mobile app} to the
 			App Store and Google Play, with a \textbf{Gen-AI RAG chat-bot}, digital documentation and multi-cloud
@@ -121,14 +123,14 @@
 			engineers and cut code-review time by \textbf{60\%}.
 
 			% FAO — Infarm
-			\vspace{5pt}
+			\vspace{3pt}
 			\item \footnotesize Migrated \clientlink{https://infarm.fao.org/}{Infarm} to \textbf{Google Cloud} on a
 			\textbf{Terraform} and \textbf{GCP Fabric} foundation, cutting infrastructural fixed-costs by
 			\textbf{30\%}, then stayed on as \textbf{individual contributor} developing \textbf{Java Spring Boot}
 			services.
 
 			% Fondazione Agnelli — Futuri
-			\vspace{5pt}
+			\vspace{3pt}
 			\item \footnotesize Delivered the
 			\cvlink{https://www.fondazioneagnelli.it/progetti/futuri-il-tuo-percorso-di-orientamento/}{Futuri}
 			learning platform for \clientlink{https://www.fondazioneagnelli.it/en/}{Fondazione Agnelli} end-to-end,
@@ -137,7 +139,7 @@
 			region locks in \textbf{Terraform}.
 		\end{itemize}
 
-		\vspace{8pt}\par
+		\vspace{5pt}\par
 		\cvsection{Projects}
 
 		\begin{itemize}[leftmargin=*, nosep, itemsep=4pt]
@@ -176,7 +178,7 @@
 
 		\end{itemize}
 
-		\vspace{10pt}\par
+		\vspace{6pt}\par
 		\cvsection{Education}
 
 		\cvsubsection{MSc, AI \& ML Engineering}{Oct 2022 -- July 2025}{UNICAL, Rende (CS), Italy}
@@ -210,7 +212,7 @@
 			\faGithub & \clientlink{https://github.com/bGuzzo}{bGuzzo} \\
 			\faLinkedin & \clientlink{https://www.linkedin.com/in/guzzobruno/}{brunoguzzo} \\
 		\end{tabularx}
-		\vspace{10pt}
+		\vspace{6pt}
 
 		\cvsection{Soft Skills}
 		\begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
@@ -218,20 +220,22 @@
 			\item Leadership \& Mentoring
 			\item Team \& Project Management
 			\item Consulting \& Client Engagement
+			\item Prototyping \& Experimentation, Stakeholder Communication
 			\item Agile Methodologies (Scrum)
 		\end{itemize}
-		\vspace{10pt}
+		\vspace{6pt}
 
 		\cvsection{Technical Skills}
 
 		{\bfseries AI \& Machine Learning}
 		\begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
 			\footnotesize
-			\item \textbf{Workflows}: Spec-driven development, Agent harnessing, Agent orchestration
-			\item \textbf{Agentic Ops}: Incident resolution, Evals, Tool calling, Guardrails, Observability
-			\item \textbf{LLM Stack}: RAG, Vector DB, Embeddings, MCP, Structured outputs, Prompt engineering
+			\item \textbf{Workflows}: Spec-driven development, AI agents, Agent orchestration, Agent harnessing
+			\item \textbf{Agentic Ops}: Incident resolution, Model~evaluation (evals), Tool calling, Guardrails,
+			Observability
+			\item \textbf{LLM Stack}: RAG, Vector databases, Embeddings, MCP, Structured outputs, Prompt engineering
 			\item \textbf{Tools}: PyTorch, Langchain, LangGraph, Claude (Anthropic), Kiro
-			\item \textbf{Topics}: LLM, Fine-Tuning, KV-Cache, Quantization, Context engineering
+			\item \textbf{Topics}: LLMs, Fine-Tuning, KV-Cache, Quantization, Context engineering
 		\end{itemize}
 		\vspace{6pt}
 
@@ -268,9 +272,8 @@
 			\item \textbf{Frameworks}: Spring Boot, Hibernate, JPA, Flask, Django, SQLAlchemy, React
 			\item \textbf{Testing}: Selenium, Junit, PyTest
 			\item \textbf{Databases}: PostgreSQL, MySQL, NoSQL
-			\item \textbf{Others}: Jira, Sprint Planning, Cloud-Native, Design Patterns, Keycloak
 		\end{itemize}
-		\vspace{10pt}
+		\vspace{6pt}
 
 		\cvsection{Languages}
 		\begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
