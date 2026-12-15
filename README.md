@@ -30,7 +30,8 @@ root is the compiled file.
 
 The page has two columns. The left column holds the work experience, the projects, and
 the education. The right column holds the photo, the contact data, and the skills.
-`fontawesome5` draws the small icons. `tikz` clips the photo into a circle.
+`fontawesome5` draws the small icons, and `simpleicons` provides the Hugging Face logo.
+`tikz` clips the photo into a circle.
 
 ---
 
