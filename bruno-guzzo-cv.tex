@@ -44,9 +44,8 @@
 	\begin{center}
 		{\LARGE\bfseries Bruno Guzzo}\par
 		\vspace{2pt}
-		{\large \textbf{System Engineer} | AI \& ML Specialist}
+		{\large \textbf{System Engineer} | AI \& ML Specialist | Consultant}
 	\end{center}
-%	\vspace{3pt}
 
 	%---------------- TWO-COLUMN LAYOUT USING MINIPAGE (70-30) ----------------
 	\begin{minipage}[t]{0.65\linewidth}
@@ -56,31 +55,24 @@
 		\cvsection{Work Experience}
 
 		\jobsection{\textbf{System Engineer I}}{April 2026 -- Present}%
-		{\cvlink{https://aws.amazon.com/}{AWS (EUSC, MO), Dublin}}
+		{\cvlink{https://aws.amazon.com/}{AWS, Dublin}}
 		\begin{itemize}[leftmargin=*, nosep]
-			% AWS — role summary + on-call / SRE (merged)
+			% AWS — role overview, services, region build
 			\item \footnotesize Deliver system engineering and operational support across \textbf{EUSC Managed
-			Operations}, operating \textbf{Amazon DynamoDB}, \textbf{Amazon Redshift} and internal transactional
-			services, and cover the \textbf{SRE on-call} rotation for \textbf{high-severity incident response}.
-			Triage runs through \textbf{RCA}, with \textbf{AI-assisted investigation} widening diagnostic coverage,
-			and follow-up work absorbed before it lands on service teams, who hold no \textbf{EUSC region access}
-			from outside the EU.
+			Operations}, operating \textbf{Amazon DynamoDB}, \textbf{Amazon Redshift}, and covering the \textbf{SRE
+			on-call} rotation for \textbf{high-severity incident response}. Support the \textbf{EUSC region build}
+			to adapt services to an \textbf{isolated region} with no critical non-EU dependencies, driving
+			\textbf{scalability}, \textbf{reliability}, and \textbf{availability} and enabling operation detached
+			from the AWS Global Network backbone, as demonstrated by the
+			\cvlink{https://aws.amazon.com/blogs/security/aws-european-sovereign-cloud-demonstrating-an-independent-operation/}
+			{Disconnect exercise}.
 
-			% AWS — Redshift Multi-AZ in EUSC
+			% AWS — multi-agent on-call
 			\vspace{3pt}
-			\item \footnotesize Delivered
-			\clientlink{https://docs.aws.amazon.com/redshift/latest/mgmt/managing-cluster-multi-az.html}{Redshift
-			Multi-AZ} for the \textbf{EUSC region build}, owning \textbf{configuration and deployment} end-to-end.
-			Traced a \textbf{low-severity proxy alarm} back to the missing feature, drove the fix to release, and
-			turned a latent \textbf{single-AZ} risk into a \textbf{resilient multi-cluster implementation}, 
-			shielding EUSC customers from \textbf{single AZ failure} and keeping their workloads continuously available.
-
-			% AWS — DynamoDB Substrate DNS
-			\vspace{3pt}
-			\item \footnotesize Owned \textbf{DynamoDB Substrate DNS} misconfiguration incident end-to-end, from
-			\textbf{first response to patch delivery}. Held the bar on high standards to review and harden the
-			intra-service \textbf{DNS allowlisting} project, sourcing a \textbf{centralized source of truth} instead
-			of allowlisting endpoints \textbf{unavailable in EUSC}.
+			\item \footnotesize Leverage \textbf{multi-agent workflows} to strengthen EUSC on-call, expanding
+			\textbf{diagnostic coverage} and shortening \textbf{root cause analysis (RCA)} and resolution timelines.
+			Conduct localized incident deep-dives to reduce \textbf{communication overhead} with service teams lacking
+			\textbf{EUSC region access} from outside the EU, resolving follow-up actions before escalation.
 
 			% internal — operational efficiency initiative (name withheld: not public)
 			\vspace{3pt}
@@ -88,8 +80,14 @@
 			through \textbf{functional analysis} to production, writing and implementing a
 			\textbf{semi-supervised technique} that clusters services tickets and surfaces \textbf{recurring,
 			cross-team issues}, turning them into business decisions. Shipped it as a \textbf{lightweight dashboard}
-			showing \textbf{effort intensity} as hours per ownership, so leadership can read team workload at a
-			glance.
+			showing \textbf{effort intensity}, so leadership can read team workload at a glance.
+
+			% AWS — DynamoDB Substrate DNS
+			\vspace{3pt}
+			\item \footnotesize Owned \textbf{DynamoDB Substrate DNS} misconfiguration incident end-to-end, from
+			\textbf{first response to patch delivery}. Held the bar on high standards to review and harden the
+			intra-service \textbf{DNS allowlisting} project, sourcing a \textbf{centralized source of truth} instead
+			of allowlisting endpoints \textbf{unavailable in EUSC}.
 
 		\end{itemize}
 
@@ -99,17 +97,17 @@
 
 		\begin{itemize}[leftmargin=*, nosep]
 			% FAO — FAOLEX / CITESLEX (advisory + build)
-			\item \footnotesize Migrated \clientlink{https://www.fao.org/home/en/}{FAO}'s legacy legal services to
+			\item \footnotesize Migrated \clientlink{https://www.fao.org/home/en/}{FAO}'s legacy legal search engine to
 			\textbf{Vertex AI} and \textbf{BigQuery}, advising on \textbf{custom-tailored RFP solutions} that raised
-			Vertex AI adoption by \textbf{30\%}, then built
-			\clientlink{https://www.fao.org/faolex/en/}{FAO-LEX} and
-			\clientlink{https://citeslex.fao.org/en}{CITES-LEX} \textbf{search} \textbf{RAG} on a concurrent
+			Vertex AI adoption by \textbf{30\%}. Then built \clientlink{https://www.fao.org/faolex/en/}{FAO-LEX} and
+			\clientlink{https://citeslex.fao.org/en}{CITES-LEX} \textbf{search RAG} on a concurrent data
 			ingestion pipeline \textbf{94\%} faster via serverless \textbf{Cloud Task} and \textbf{Cloud Run}.
 
 			% IEO / MIMIT — BIANCA
 			\vspace{3pt}
 			\item \footnotesize Led the \textbf{functional analysis} and \textbf{cloud-native architecture} of
-			\cvlink{https://www.reply.com/en/newsroom/news/ieo-and-laife-reply-join-forces-to-digitalise-the-biobank-through-artificial-intelligence}{BIANCA},
+			\cvlink{https://www.reply.com/en/newsroom/news/ieo-and-laife-reply-join-forces-to-digitalise-%
+the-biobank-through-artificial-intelligence}{BIANCA},
 			Italy's first AI-based digital biobank, for \clientlink{https://www.ieo.it/en/}{IEO} under the
 			\clientlink{https://www.mimit.gov.it/en}{MIMIT}
 			\textit{Accordi per l'Innovazione} programme, from requirements to sprint planning.
@@ -119,12 +117,12 @@
 			\item \footnotesize Directed a cross-functional team shipping the
 			\clientlink{https://azimutyachts.com/en/azimut-yachts-app/}{Azimut Yachts} \textbf{B2C mobile app} to the
 			App Store and Google Play, with a \textbf{Gen-AI RAG chat-bot}, digital documentation and multi-cloud
-			\textbf{CRM integration} on serverless \textbf{micro-services} via \textbf{Google Pub/Sub}; mentored the
-			engineers and cut code-review time by \textbf{60\%}.
+			\textbf{CRM integration} on a \textbf{serverless micro-services} infrastrciutrure via \textbf{Google Pub/Sub};
+			mentored juniors engineers and cut code-review time by \textbf{60\%}.
 
 			% FAO — Infarm
 			\vspace{3pt}
-			\item \footnotesize Migrated \clientlink{https://infarm.fao.org/}{Infarm} to \textbf{Google Cloud} on a
+			\item \footnotesize Migrated \clientlink{https://infarm.fao.org/}{FAO Infarm} to \textbf{Google Cloud} on a
 			\textbf{Terraform} and \textbf{GCP Fabric} foundation, cutting infrastructural fixed-costs by
 			\textbf{30\%}, then stayed on as \textbf{individual contributor} developing \textbf{Java Spring Boot}
 			services.
@@ -137,13 +135,20 @@
 			from \textbf{functional analysis} and \textbf{customer discussions} through \textbf{Java Spring Boot}
 			implementation to ship, keeping \textbf{GDPR} compliance through strict \textbf{IAM policies} and
 			region locks in \textbf{Terraform}.
+
+			% Vodafone — Rete Sicura
+			\vspace{3pt}
+			\item \footnotesize Drove the \textbf{architectural planning} and \textbf{refactoring} to migrate
+			\clientlink{https://www.vodafone.com/}{Vodafone}'s
+			\cvlink{https://privati.vodafone.it/rete-sicura}{Rete Sicura} from a \textbf{monolithic service on EC2
+			VMs} to \textbf{serverless microservices} on \textbf{AWS ECS} with \textbf{Fargate}.
 		\end{itemize}
 
 		\vspace{5pt}\par
 		\cvsection{Projects}
 
 		\begin{itemize}[leftmargin=*, nosep, itemsep=4pt]
-			\item \footnotesize \cvlink{https://github.com/bGuzzo/air-kv-llama.cpp}{Air-KV}: 
+			\item \footnotesize \cvlink{https://github.com/bGuzzo/air-kv-llama.cpp}{Air-KV}:
 			a \clientlink{https://github.com/ggml-org/llama.cpp}{llama.cpp} fork that implements a
 			\textbf{cross-layer KV-cache sharing map} for dense
 			\clientlink{https://huggingface.co/collections/Qwen/qwen35}{Qwen3.5} on \textbf{Apple Silicon}.
@@ -184,8 +189,8 @@
 		\cvsubsection{MSc, AI \& ML Engineering}{Oct 2022 -- July 2025}{UNICAL, Rende (CS), Italy}
 		\begin{itemize}[leftmargin=*, nosep]
 			\item \footnotesize
-			\cvlink{https://github.com/bGuzzo/msc-ai-ml-thesis-anomaly-detection}{Anomaly Detection with Deep AEs}: Built AE-SAD, a semi-supervised autoencoder for imbalanced data, and tested
-			under-sampling effects.
+			\cvlink{https://github.com/bGuzzo/msc-ai-ml-thesis-anomaly-detection}{Anomaly Detection with Deep AEs}:
+			Built AE-SAD, a semi-supervised autoencoder for imbalanced data, and tested under-sampling effects.
 		\end{itemize}
 		\vspace{3pt}
 
@@ -221,7 +226,7 @@
 			\item Leadership \& Mentoring
 			\item Team \& Project Management
 			\item Consulting \& Client Engagement
-			\item Prototyping \& Experimentation, Stakeholder Communication
+			\item Prototyping \& Stakeholder Communication
 			\item Agile Methodologies (Scrum)
 		\end{itemize}
 		\vspace{6pt}
